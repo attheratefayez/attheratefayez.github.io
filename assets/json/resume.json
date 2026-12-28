@@ -65,98 +65,41 @@
       "studyType": "B.Sc.",
       "startDate": "2019-01",
       "endDate": "2024-03",
-      "courses": [
-        "Thesis: Optimization of Conflict-Based Search for Multi-Objective Multi-Agent Path Finding"
-      ]
+      "courses": ["Thesis: Optimization of Conflict-Based Search for Multi-Objective Multi-Agent Path Finding"]
     }
   ],
   "skills": [
     {
       "name": "Languages",
-      "keywords": [
-        "C++",
-        "Python",
-        "C",
-        "MATLAB",
-        "Bash"
-      ]
+      "keywords": ["C++", "Python", "C", "MATLAB", "Bash"]
     },
     {
       "name": "Robotics Software",
-      "keywords": [
-        "ROS 2 (Humble, Jazzy)",
-        "ros2_control",
-        "Nav2",
-        "Micro-ROS",
-        "slam_toolbox",
-        "MOLA",
-        "URDF",
-        "NAOqi"
-      ]
+      "keywords": ["ROS 2 (Humble, Jazzy)", "ros2_control", "Nav2", "Micro-ROS", "slam_toolbox", "MOLA", "URDF", "NAOqi"]
     },
     {
       "name": "Control & Estimation",
-      "keywords": [
-        "MPC",
-        "LQR",
-        "PID",
-        "Adaptive Control",
-        "Extended Kalman Filter",
-        "Dynamic Modeling"
-      ]
+      "keywords": ["MPC", "LQR", "PID", "Adaptive Control", "Extended Kalman Filter", "Dynamic Modeling"]
     },
     {
       "name": "Simulation",
-      "keywords": [
-        "Gazebo Harmonic",
-        "MuJoCo",
-        "Pinocchio",
-        "Digital Twins"
-      ]
+      "keywords": ["Gazebo Harmonic", "MuJoCo", "Pinocchio", "Digital Twins"]
     },
     {
       "name": "Robot Learning & AI",
-      "keywords": [
-        "PyTorch",
-        "Stable-Baselines3",
-        "Reinforcement Learning (PPO, SAC)",
-        "Whisper ASR",
-        "vLLM",
-        "RAG"
-      ]
+      "keywords": ["PyTorch", "Stable-Baselines3", "Reinforcement Learning (PPO, SAC)", "Whisper ASR", "vLLM", "RAG"]
     },
     {
       "name": "Embedded Systems",
-      "keywords": [
-        "ESP32",
-        "ATmega328p",
-        "PlatformIO",
-        "Micro-ROS Firmware",
-        "Motor Control (PWM, PID)"
-      ]
+      "keywords": ["ESP32", "ATmega328p", "PlatformIO", "Micro-ROS Firmware", "Motor Control (PWM, PID)"]
     },
     {
       "name": "Robot Platforms",
-      "keywords": [
-        "UR5e",
-        "Niryo Ned3 Pro",
-        "Hiwonder JetAcker",
-        "NAO v6",
-        "TurtleBot 4",
-        "Custom Mecanum AMR"
-      ]
+      "keywords": ["UR5e", "Niryo Ned3 Pro", "Hiwonder JetAcker", "NAO v6", "TurtleBot 4", "Custom Mecanum AMR"]
     },
     {
       "name": "Tools",
-      "keywords": [
-        "Linux",
-        "Git",
-        "CMake",
-        "Docker",
-        "GoogleTest",
-        "pytest",
-        "Qt6"
-      ]
+      "keywords": ["Linux", "Git", "CMake", "Docker", "GoogleTest", "pytest", "Qt6"]
     }
   ],
   "projects": [
@@ -177,19 +120,14 @@
     {
       "name": "Path Sync: Multi-Agent Pathfinding Platform",
       "summary": "C++20/Qt6 tool (about 10k lines) to run, visualize and benchmark 17 planners.",
-      "highlights": [
-        "A*, JPS, D* Lite, CBS, M*, multi-objective A*, RRT*-based",
-        "Solvers load as runtime plugins, with 161 GoogleTest tests"
-      ],
+      "highlights": ["A*, JPS, D* Lite, CBS, M*, multi-objective A*, RRT*-based", "Solvers load as runtime plugins, with 161 GoogleTest tests"],
       "startDate": "2025-02",
       "url": "https://github.com/attheratefayez/path_sync"
     },
     {
       "name": "Reaction-Wheel Self-Balancing Robot (LQR)",
       "summary": "Lagrangian model and LQR with an adaptive balance-point correction, validated in MuJoCo.",
-      "highlights": [
-        "ESP32 firmware: IMU, encoder, FOC motor control, 200 Hz loop"
-      ],
+      "highlights": ["ESP32 firmware: IMU, encoder, FOC motor control, 200 Hz loop"],
       "startDate": "2022-09",
       "endDate": "2022-12",
       "url": "https://attheratefayez.github.io/projects/5_lqr_reaction_wheel/"
@@ -208,9 +146,7 @@
     {
       "name": "GripX: Mobile Manipulator in Simulation",
       "summary": "Ackermann-steered base with an arm and parallel gripper, modeled in URDF/xacro and simulated in Gazebo.",
-      "highlights": [
-        "ros2_control: Ackermann steering, joint trajectory and gripper action controllers"
-      ],
+      "highlights": ["ros2_control: Ackermann steering, joint trajectory and gripper action controllers"],
       "startDate": "2024-08",
       "endDate": "2025-03",
       "url": "https://attheratefayez.github.io/projects/6_gripx/"
