@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Robotics Engineer @ <i> Unipolar Automation Technologies.</i> B.Sc in Mecahtronics Engineering.
+subtitle: Robotics Engineer. M.Sc. student in Mechatronics Engineering at KUET.
 
 profile:
   align: right
@@ -10,7 +10,7 @@ profile:
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Fayez</p>
-    <p>B.Sc in Mechatronics Engineering,</p>
+    <p>M.Sc. student, Mechatronics Engineering,</p>
     <p>Khulna University of Engineering & Technology,</p>
     <p>Khulna, Bangladesh.</p>
 
@@ -28,12 +28,10 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hi, I am **Fayez**, a **Robotics Engineer** working in the **R&D Team** at a private organization. 
-Currently, I am developing a **prototype of an Autonomous Mobile Robot**. 
+Hi, I am **Fayez**, a **Robotics Engineer** with 2+ years of building **ROS 2** systems on real hardware: autonomous mobile robot navigation, embedded motor control on **ESP32**, and a **NAO v6** humanoid.
 
-I am working with **ROS2** and its various Frameworks like: Nav2, ROS2-Control, MoveIt etc. I am using **C++** and **Python** 
-in my daily tasks and continuously trying to improve my skills on those frameworkds and languages. 
+At **Unipolar Automation Technologies** I led development of [KernelBot](/projects/2_kernelbot/), a mecanum robot that navigates the office on its own. At **Crescent Quantek** I maintained NAO v6, UR5e and TurtleBot 4 robots and trained people to use them.
 
-I have experience working with different type of **micro-controllers** since my undergraduate days, which includes **Arduino, ESP32, AtMega32**. 
+I am now doing my M.Sc. in Mechatronics Engineering at **KUET**, where I also completed my B.Sc. Recently I have been building a [humanoid teaching assistant](/projects/3_nao_tutor/).
 
-I am passionate about programming, mathematics, AI/ML and outer-space. Tring to be a better learner. 
+I am passionate about programming, mathematics, AI/ML and outer space.

@@ -5,7 +5,7 @@ permalink: /projects/
 description: Refer to Github to see all the projects
 nav: true
 nav_order: 2
-display_categories: ["Robotics", "Signal Processing", "C++", "AI/ML"]
+display_categories: ["Robotics", "Signal Processing", "C++", "Tools", "AI/ML"]
 horizontal: false
 ---
 
