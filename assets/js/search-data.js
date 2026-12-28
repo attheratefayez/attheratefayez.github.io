@@ -37,6 +37,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/https:/registry.jsonresume.org/attheratefayez";
           },
+        },{id: "nav-gallery",
+          title: "gallery",
+          description: "Photos from my work, the lab and my workspace.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/gallery/";
+          },
         },{id: "post-std-string-and-std-string-view-in-cpp",
         
           title: "std::string and std::string_view in cpp",
