@@ -104,14 +104,59 @@ ninja.data = [{
               window.location.href = "/projects/1_drawing_with_fourier_series/";
             },},{id: "projects-path-sync",
           title: 'Path Sync',
-          description: "This project visualizes and somewhat analyzes the performance of different path finding algorithms. It can currently solve SAPF and MAPF problems and show the results.",
+          description: "A C++20/Qt6 tool to run, visualize and benchmark 17 single-agent, multi-agent and multi-objective path planners.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_path_sync/";
+            },},{id: "projects-sqlite-client",
+          title: 'SQLite Client',
+          description: "A PyQt6 database client with ER diagrams, Docker volume support and an AI chat assistant.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/1_sqlite_client/";
+            },},{id: "projects-ur5e-path-tracking-control",
+          title: 'UR5e Path-Tracking Control',
+          description: "Ongoing research project. Details are private for now.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/1_ur5e_path_tracking/";
             },},{id: "projects-guessdigitnn",
           title: 'GuessDigitNN',
           description: "A simple app that tries to guess what number is drawn on the canvas. Under the hood is a CNN trained on MNIST dataset.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2_guessDigitNN/";
+            },},{id: "projects-kernelbot-autonomous-mobile-robot",
+          title: 'KernelBot: Autonomous Mobile Robot',
+          description: "A 4-wheel mecanum AMR that navigates an office on its own, from motor firmware to navigation.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/2_kernelbot/";
+            },},{id: "projects-real-time-signal-analysis",
+          title: 'Real-Time Signal Analysis',
+          description: "A desktop app to generate, record, filter and denoise signals, with live FFT and spectrogram views.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/2_real_time_signal_analysis/";
+            },},{id: "projects-simplr",
+          title: 'simplr',
+          description: "A command-line tool that explains CMake build errors in plain English using a local LLM.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/2_simplr/";
+            },},{id: "projects-nao-tutor-humanoid-teaching-assistant",
+          title: 'NAO Tutor: Humanoid Teaching Assistant',
+          description: "Ongoing research project. Details are private for now.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/3_nao_tutor/";
+            },},{id: "projects-escape-from-phobos-space-autonomy-competition",
+          title: 'Escape from Phobos: Space Autonomy Competition',
+          description: "Guidance and control that flies a shuttle through a moving debris field with MPC and EKF tracking.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/4_escape_from_phobos/";
+            },},{id: "projects-reaction-wheel-self-balancing-robot",
+          title: 'Reaction-Wheel Self-Balancing Robot',
+          description: "LQR with an adaptive balance point, validated in MuJoCo, with ESP32 firmware.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/5_lqr_reaction_wheel/";
+            },},{id: "projects-gripx-mobile-manipulator-in-simulation",
+          title: 'GripX: Mobile Manipulator in Simulation',
+          description: "An Ackermann-steered base with an arm and parallel gripper, simulated in Gazebo with ros2_control.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/6_gripx/";
             },},{
         id: 'social-email',
         title: 'email',
@@ -131,7 +176,7 @@ ninja.data = [{
         title: 'LinkedIn',
         section: 'Socials',
         handler: () => {
-          window.open("https://www.linkedin.com/in/faizurrahmanfayez", "_blank");
+          window.open("https://www.linkedin.com/in/attheratefayez", "_blank");
         },
       },{
       id: 'light-theme',
