@@ -164,6 +164,29 @@ ul.task-list input[type="checkbox"] {
   text-align: center;
 }
 
+// Photo gallery: two equal tiles per row; medium-zoom enlarges a photo on click
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+
+  @media (max-width: 576px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+// On the class, not under .gallery-grid: medium-zoom's enlarged copy sits outside the grid
+img.gallery-thumb {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+
+  &.medium-zoom-image--opened {
+    object-fit: contain; // show the whole photo, not the cropped tile
+  }
+}
+
 // Card
 
 .card {
@@ -172,6 +195,13 @@ ul.task-list input[type="checkbox"] {
   .card-img {
     width: 100%;
     padding-top: 1.25rem;
+  }
+
+  // Same frame for every project thumbnail, so cards in a row line up
+  img.card-img-top {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
   }
 
   .card-title {
