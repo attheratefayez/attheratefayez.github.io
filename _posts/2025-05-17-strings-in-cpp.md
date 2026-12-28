@@ -10,7 +10,7 @@ featured: true
 ---
 
 Strings are sequence of characters. This is how C handles string.
-The C-style string (const char*) holds nothing but the sequence of characters.
+The C-style string (const char\*) holds nothing but the sequence of characters.
 
 ```c++
 const char* name = "First Last";

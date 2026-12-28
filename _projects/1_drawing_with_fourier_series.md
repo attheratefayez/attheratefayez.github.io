@@ -44,5 +44,5 @@ Learn more about:
 
 1. DFT: <a href="https://www.robots.ox.ac.uk/~sjrob/Teaching/SP/l7.pdf">Drawing with Fourier Series.</a>
 2. Complex Fourier Series:
-   - <a href="https://math24.net/complex-form-fourier-series.html">Math24: Complex Fourier Series.</a>
+   - <a href="https://web.archive.org/web/20250305174252/https://math24.net/complex-form-fourier-series.html">Math24: Complex Fourier Series.</a>
    - <a href="https://npflueger.people.amherst.edu/math19/1201%20Complex%20Fourier%20Series.pdf">Nathan Pflueger Note: Complex Fourier Series.</a>
