@@ -3,6 +3,7 @@ layout: page
 title: simplr
 description: A command-line tool that explains CMake build errors in plain English using a local LLM.
 importance: 2
+img: assets/img/simplr/card.png
 category: "Tools"
 ---
 

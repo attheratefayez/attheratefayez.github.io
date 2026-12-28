@@ -3,6 +3,7 @@ layout: page
 title: "Escape from Phobos: Space Autonomy Competition"
 description: Guidance and control that flies a shuttle through a moving debris field with MPC and EKF tracking.
 importance: 4
+img: assets/img/escape_from_phobos/phobos.jpg
 category: "Robotics"
 ---
 
@@ -16,3 +17,5 @@ I built the full guidance and control stack that flies a simulated shuttle throu
 - **Tooling:** a live camera and radar dashboard in a separate process, so plotting never stalls control, and a flight recorder for every run.
 
 I also drafted a conference paper on how EKF debris tracking affects MPC performance.
+
+_Thumbnail: Phobos imaged by the Mars Reconnaissance Orbiter (NASA/JPL-Caltech/University of Arizona, public domain)._

@@ -3,6 +3,7 @@ layout: page
 title: "GripX: Mobile Manipulator in Simulation"
 description: An Ackermann-steered base with an arm and parallel gripper, simulated in Gazebo with ros2_control.
 importance: 6
+img: assets/img/gripx/gazebo.png
 category: "Robotics"
 ---
 
