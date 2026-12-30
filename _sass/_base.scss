@@ -906,6 +906,16 @@ figure.highlight {
   margin: 0 0 1rem;
 }
 
+// Code from earlier stages in {% stage %} blocks; hover to read it at full strength
+.staged .stage-old {
+  opacity: 0.4;
+  transition: opacity 0.2s;
+}
+
+.staged:hover .stage-old {
+  opacity: 1;
+}
+
 pre {
   color: var(--global-theme-color);
   background-color: var(--global-code-bg-color);

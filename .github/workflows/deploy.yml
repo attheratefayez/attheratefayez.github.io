@@ -7,6 +7,8 @@ on:
       - main
     paths:
       - "assets/**"
+      - "_code/**"
+      - "_plugins/**"
       - "_sass/**"
       - "**.bib"
       - "**.html"
@@ -35,6 +37,8 @@ on:
       - main
     paths:
       - "assets/**"
+      - "_code/**"
+      - "_plugins/**"
       - "_sass/**"
       - "**.bib"
       - "**.html"
